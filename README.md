@@ -1,36 +1,16 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-</head>
-<body>
+# Java Software Engineering Projects
 
-<h1>Java Software Engineering Projects</h1>
+Five independent Java assignments in object-oriented design, collections, and concurrency. Start with the playlist for a compact example of designing a class around how callers will use it.
 
-<p>
-    A collection of Java projects illustrating OOP principles, Java basics, inheritance, interfaces, generics, and data structures. Covers design patterns, recursion, multithreading, error handling, and SOLID principles. Ideal for exploring foundational to advanced Java programming concepts and design techniques.
-</p>
+## Inside the playlist
 
-<h2>Projects</h2>
+The same collection can be traversed in different orders and filtered by artist, genre, or duration. The class implements interfaces for those iteration modes alongside cloning and equality. Open the class and its caller side by side. [Playlist implementation](Playlist/src/Playlist.java) · [Example usage](Playlist/src/Main.java)
 
-<ul>
-    <li>
-        <strong>Battleship Game:</strong> Implements the classic Battleship game with an emphasis on algorithmic challenges, including grid management, ship placement, and hit/miss detection. Key focus on efficient algorithms for checking game conditions and optimizing the search space for computer players.
-    </li>
-    <li>
-        <strong>Sliding Puzzle:</strong> A 2D sliding puzzle game highlighting the use of classes and heuristic search for efficient solutions. Involves working with data structures to represent the board and applying heuristic techniques (e.g., A* search) to find optimal moves and explore possible states.
-    </li>
-    <li>
-        <strong>Object Identity and Math Functions:</strong> Demonstrates object identity principles with a focus on <code>hashCode</code>, <code>equals</code>, and <code>toString</code> operations. The math functionality component uses inheritance to create a hierarchy of mathematical operations, showcasing polymorphism and code reuse.
-    </li>
-    <li>
-        <strong>Playlist:</strong> A music playlist management system that emphasizes working with Java collections and data structures. Demonstrates handling exceptions, object copying, and iterator usage, providing a comprehensive look at manipulating and managing dynamic collections of items.
-    </li>
-    <li>
-        <strong>Recursion, Threads & Binary Trees:</strong> Combines recursive algorithms, multithreading, and binary tree operations. Covers recursive methods for traversing trees, implementing binary search, and leveraging threads for concurrent tree processing, providing a deeper understanding of parallel processing and tree-based data structures.
-    </li>
-</ul>
+| Project | Where to start |
+|---|---|
+| Sliding puzzle | Inspect how the board stores tiles, copies state, and tests equality. [Board](Sliding_Puzzle/src/Board.java) |
+| Mathematical expressions | Follow a sum or a product through the hierarchy of functions. [Function classes](Objects_Identity%26Math_Functions/src) |
+| Recursion and threads | Inspect the tree traversal that finds the level with the largest sum. [LevelLargestSum](Recursion_Threads%26Binary_Trees/src/LevelLargestSum.java) |
+| Battleship | Follow a turn from input through board updates. [Game entry point](Battleship/src/Main.java) |
 
-</body>
-</html>
+Open one assignment’s `src` folder at a time. Each has its own `Main` class.
